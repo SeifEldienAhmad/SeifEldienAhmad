@@ -8,7 +8,7 @@ Junior Penetration Tester and Offensive Security enthusiast with a strong intere
 - Building hands-on security labs and automation tools
 - Contributing to open-source security projects
 - Preparing for professional cybersecurity certifications
-- Junior IT Support @[arslanTech](https://arslantech-eg.com)
+- Junior IT Support @ [arslanTech](https://arslantech-eg.com)
 
 ## Interests
 
