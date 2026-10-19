@@ -1,4 +1,4 @@
-# Hi, I'm Seif Eldien Ahmad Mohammad
+# Hi, I'm Seif Eldien Ahmad Mohammad (0xdaphantom)
 
 Junior Penetration Tester and Offensive Security enthusiast with a strong interest in Linux, networking, and security automation.
 
@@ -8,6 +8,7 @@ Junior Penetration Tester and Offensive Security enthusiast with a strong intere
 - Building hands-on security labs and automation tools
 - Contributing to open-source security projects
 - Preparing for professional cybersecurity certifications
+- Junior IT Support @[arslanTech](https://arslantech-eg.com)
 
 ## Interests
 
@@ -17,7 +18,7 @@ Junior Penetration Tester and Offensive Security enthusiast with a strong intere
 - Python Automation
 - Active Directory Security
 - Web Security
-- Cloud Security
+- IT Engineering
 
 ## Connect
 
