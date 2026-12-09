@@ -2,8 +2,6 @@
   <a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=seifeldienahmad"><img src="https://www.gitskins.com/api/section/hero?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4&v=3" alt="seifeldienahmad hero visual](https://www.gitskins.com/api/section/hero?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4](https://www.gitskins.com/api/section/hero?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4)"></a>
 </p>
 
-<p align="center"><b>0xdaphantom</b> ·<br/><sub>Penetration Tester | IT Support @arslantech | Software Engineer</sub></p>
-
 <p align="center"><a href="https://github.com/seifeldienahmad">GitHub</a> · <a href="https://seifeldienahmad-portfolio.vercel.app">Website</a></p>
 
 <details open>
