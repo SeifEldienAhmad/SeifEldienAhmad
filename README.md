@@ -22,12 +22,12 @@
 </p>
 
 
-    [BashScripts](https://github.com/SeifEldienAhmad/BashScripts) · ★ 2 — &gt; A curated collection of Bash scripts for Linux system automation, resource monitoring, backups, an
-    [CCTV-Hacking-Simulated-Environment-Only-](https://github.com/SeifEldienAhmad/CCTV-Hacking-Simulated-Environment-Only-) · ★ 1 — Lab-only CCTV security assessment: TurnKey ZoneMinder setup, safe scanning, CVE research &amp; PoC valid
-    [Penetration-Testing-on-Metasploitable2](https://github.com/SeifEldienAhmad/Penetration-Testing-on-Metasploitable2) · ★ 1 — Hands-on pentest project using Kali Linux vs Metasploitable2. Includes full workflow: Nmap scanning,
-    [ghost0-Assistant](https://github.com/SeifEldienAhmad/ghost0-Assistant) · ★ 0 — ghost0 - AI-powered penetration testing assistant for CTFs and bug bounty hunting. Integrates web le
-    [seifeldienahmad-portfolio](https://github.com/SeifEldienAhmad/seifeldienahmad-portfolio) · ★ 0 — The source code and assets for my personal portfolio website, showcasing my skills, projects, and pr
-    [Website-Hacking-Project-](https://github.com/SeifEldienAhmad/Website-Hacking-Project-) · ★ 0 — Internship project on web application security covering SQL Injection, Command Injection, and Login 
+[BashScripts](https://github.com/SeifEldienAhmad/BashScripts) · ★ 2 — &gt; A curated collection of Bash scripts for Linux system automation, resource monitoring, backups, an
+[CCTV-Hacking-Simulated-Environment-Only-](https://github.com/SeifEldienAhmad/CCTV-Hacking-Simulated-Environment-Only-) · ★ 1 — Lab-only CCTV security assessment: TurnKey ZoneMinder setup, safe scanning, CVE research &amp; PoC valid
+[Penetration-Testing-on-Metasploitable2](https://github.com/SeifEldienAhmad/Penetration-Testing-on-Metasploitable2) · ★ 1 — Hands-on pentest project using Kali Linux vs Metasploitable2. Includes full workflow: Nmap scanning,...etc.
+[ghost0-Assistant](https://github.com/SeifEldienAhmad/ghost0-Assistant) · ★ 0 — ghost0 - AI-powered penetration testing assistant for CTFs and bug bounty hunting. Integrates web le
+[seifeldienahmad-portfolio](https://github.com/SeifEldienAhmad/seifeldienahmad-portfolio) · ★ 0 — The source code and assets for my personal portfolio website, showcasing my skills, projects, and problem solving
+[Website-Hacking-Project-](https://github.com/SeifEldienAhmad/Website-Hacking-Project-) · ★ 0 — Internship project on web application security covering SQL Injection, Command Injection, and Login bypassing
 
 
 </details>
