@@ -35,8 +35,8 @@
 <details>
 <summary><b>📊 By the numbers</b></summary>
 <br/>
+  
 <b>16</b> public repositories, <b>4</b> stars, <b>105</b> contributions in the last year, a longest streak of <b>4</b> days and <b>8</b> followers.
-
 
 <p align="center">
 <img src="https://www.gitskins.com/api/section/stats?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4" alt="seifeldienahmad stats visual" />
