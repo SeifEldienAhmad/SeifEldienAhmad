@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=seifeldienahmad"><img src="https://www.gitskins.com/api/section/hero?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4" alt="seifeldienahmad hero visual" /></a>
 </p>
 
-<p align="center"><b>Seif Eldien Ahmad Mohammad</b> · Frontend or full-stack engineer<br/><sub>Penetration Tester | IT Support @arslantech | Developer</sub></p>
+<p align="center"><b>0xdaphantom</b> ·<br/><sub>Penetration Tester | IT Support @arslantech | Software Engineer</sub></p>
 
 <p align="center"><a href="https://github.com/seifeldienahmad">GitHub</a> · <a href="https://seifeldienahmad-portfolio.vercel.app">Website</a></p>
 
@@ -62,7 +62,103 @@
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4" alt="seifeldienahmad social visual" />
 </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/seifeldienahmad" target="_blank">
+    <svg width="640" height="170" viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bgGradLi" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#090d16" />
+          <stop offset="100%" stop-color="#111827" />
+        </linearGradient>
+        <linearGradient id="neonBorderLi" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#00f5d4" />
+          <stop offset="50%" stop-color="#00bbf9" />
+          <stop offset="100%" stop-color="#f15bb5" />
+        </linearGradient>
+        <clipPath id="avatarClipLi">
+          <circle cx="95" cy="85" r="46" />
+        </clipPath>
+      </defs>
+
+      <rect x="4" y="4" width="632" height="162" rx="18" fill="url(#bgGradLi)" stroke="url(#neonBorderLi)" stroke-width="2.5" />
+
+      <circle cx="95" cy="85" r="49" fill="none" stroke="#00f5d4" stroke-width="2.5" />
+      <image href="https://avatars.githubusercontent.com/u/208047660?u=09308abf48b536c5078daa286cc649a6e64a8835&amp;v=4" x="49" y="39" width="92" height="92" clip-path="url(#avatarClipLi)" preserveAspectRatio="xMidYMid slice" />
+
+      <text x="165" y="72" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0.5">seifeldienahmad</text>
+      <text x="165" y="102" fill="#00bbf9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">LinkedIn Profile</text>
+      <text x="165" y="128" fill="#9ca3af" font-family="Consolas, monospace" font-size="13">linkedin.com/in/seifeldienahmad</text>
+
+      <rect x="505" y="55" width="96" height="60" rx="12" fill="#0a66c2" />
+      <text x="553" y="96" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle">in</text>
+    </svg>
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/@seifeldienahmad" target="_blank">
+    <svg width="640" height="170" viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bgGradYt" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#090d16" />
+          <stop offset="100%" stop-color="#111827" />
+        </linearGradient>
+        <linearGradient id="neonBorderYt" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ff0055" />
+          <stop offset="50%" stop-color="#f15bb5" />
+          <stop offset="100%" stop-color="#00f5d4" />
+        </linearGradient>
+        <clipPath id="avatarClipYt">
+          <circle cx="95" cy="85" r="46" />
+        </clipPath>
+      </defs>
+
+      <rect x="4" y="4" width="632" height="162" rx="18" fill="url(#bgGradYt)" stroke="url(#neonBorderYt)" stroke-width="2.5" />
+
+      <circle cx="95" cy="85" r="49" fill="none" stroke="#ff0055" stroke-width="2.5" />
+      <image href="https://avatars.githubusercontent.com/u/208047660?u=09308abf48b536c5078daa286cc649a6e64a8835&amp;v=4" x="49" y="39" width="92" height="92" clip-path="url(#avatarClipYt)" preserveAspectRatio="xMidYMid slice" />
+
+      <text x="165" y="72" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0.5">@seifeldienahmad</text>
+      <text x="165" y="102" fill="#ff2a6d" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">YouTube Channel</text>
+      <text x="165" y="128" fill="#9ca3af" font-family="Consolas, monospace" font-size="13">youtube.com/@seifeldienahmad</text>
+
+      <rect x="502" y="58" width="96" height="54" rx="14" fill="#ff0000" />
+      <polygon points="541,72 541,98 565,85" fill="#ffffff" />
+    </svg>
+  </a>
+</p>
+<p align="center">
+  <a href="https://tryhackme.com/p/0xdaphantom" target="_blank">
+    <svg width="640" height="170" viewBox="0 0 640 170" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bgGradThm" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#090d16" />
+          <stop offset="100%" stop-color="#111827" />
+        </linearGradient>
+        <linearGradient id="neonBorderThm" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#88cc14" />
+          <stop offset="50%" stop-color="#00f5d4" />
+          <stop offset="100%" stop-color="#c1121f" />
+        </linearGradient>
+        <clipPath id="avatarClipThm">
+          <circle cx="95" cy="85" r="46" />
+        </clipPath>
+      </defs>
+
+      <rect x="4" y="4" width="632" height="162" rx="18" fill="url(#bgGradThm)" stroke="url(#neonBorderThm)" stroke-width="2.5" />
+
+      <circle cx="95" cy="85" r="49" fill="none" stroke="#88cc14" stroke-width="2.5" />
+      <image href="https://avatars.githubusercontent.com/u/208047660?u=09308abf48b536c5078daa286cc649a6e64a8835&amp;v=4" x="49" y="39" width="92" height="92" clip-path="url(#avatarClipThm)" preserveAspectRatio="xMidYMid slice" />
+
+      <text x="165" y="72" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0.5">0xdaphantom</text>
+      <text x="165" y="102" fill="#88cc14" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">TryHackMe Profile</text>
+      <text x="165" y="128" fill="#9ca3af" font-family="Consolas, monospace" font-size="13">tryhackme.com/p/0xdaphantom</text>
+
+      <rect x="502" y="55" width="96" height="60" rx="12" fill="#212c42" stroke="#88cc14" stroke-width="1.5" />
+      <text x="550" y="93" fill="#88cc14" font-family="Consolas, monospace" font-size="22" font-weight="800" text-anchor="middle">THM</text>
+    </svg>
+  </a>
+</p>
 
 </details>
 
-<p align="center"><sub>Seif Eldien Ahmad Mohammad · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=seifeldienahmad">GitSkins</a></sub></p>
+<p align="center"><sub>Seif Eldien Ahmad · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=seifeldienahmad">GitSkins</a></sub></p>
