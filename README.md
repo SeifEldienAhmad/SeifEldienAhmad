@@ -15,24 +15,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=seifeldienahmad&mode=dark&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-stack?username=seifeldienahmad&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, TypeScript, Python, C, Shell, CSS" />
 </picture>
-<br/>
-<p align="center">
-<img src="https://www.gitskins.com/api/section/stack?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4" alt="seifeldienahmad stack visual" />
-</p>
-</details>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-log?username=seifeldienahmad&mode=dark&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/metro-log?username=seifeldienahmad&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=seifeldienahmad&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208047660%3Fu%3D09308abf48b536c5078daa286cc649a6e64a8835%26v%3D4" alt="seifeldienahmad stats visual" />
-</p>
-
-<p align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=seifeldienahmad&theme=neon" alt="seifeldienahmad contribution activity"/>
-</p>
-</details>
 <p align="center">
   <a href="https://www.linkedin.com/in/seifeldienahmad" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-seifeldienahmad-090d16?style=for-the-badge&logo=linkedin&logoColor=00bbf9&labelColor=111827&color=00bbf9" alt="LinkedIn" />
