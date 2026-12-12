@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=seifeldienahmad&mode=dark&v=2026-11-11-1" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=seifeldienahmad&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, TypeScript, Python, C, Shell, CSS" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=seifeldienahmad&mode=dark&v=2026-11-11-2" width="100%" alt="Languages: JavaScript, TypeScript, Python, C, Shell, CSS" />
 </picture>
 
 <picture>
